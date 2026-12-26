@@ -2,5 +2,7 @@
   "mensagemId": 1,
   "mensagem": "",
   "onlineEmManutencao": false,
-  "textoManutencao": "Online em manutenção. Voltamos em breve"
+  "textoManutencao": "Online em manutenção. Voltamos em breve",
+  "exigirAnuncio": true,
+  "travarDns": true
 }
